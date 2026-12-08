@@ -2,7 +2,7 @@
 
 > *Heaven's evil.*
 
-有时也会化身为 `williehen` —— 一个刚入门的 **Crypto** 玩家，主打一个什么都了解一点点，平时用 Python 和 SageMath 跟各种数学题（以及报错）斗智斗勇。
+有时也会化身为 `williehen` —— 一个刚入门的大三 **Crypto** 玩家，主打一个什么都了解一点点，平时用 Python 和 SageMath 跟各种数学题（以及报错）斗智斗勇。
 
 ```python
 baymax = {
