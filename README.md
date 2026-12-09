@@ -17,11 +17,7 @@ baymax = {
 }
 ```
 
-#### 随便逛逛
-
-- **Blog**：[Baymax' blogs](https://baymax-fools.github.io/) — 刷题笔记、国密与密码协议学习记录，偶尔写点踩坑日常
-- **Crypto Exp**：[`ctf_crypto_exp`](https://github.com/Baymax-Fools/ctf_crypto_exp) — 边学边攒的自用密码学脚本和 SageMath 模板
+- **Blog**：[Baymax' blogs](https://baymax-fools.github.io/) — 刷题笔记、国密与密码协议学习记录
+- **Crypto Exp**：[`ctf_crypto_exp`](https://github.com/Baymax-Fools/ctf_crypto_exp) — 自用密码学脚本和 SageMath 模板
 
 ---
-
-<sub>新手血泪教训：在 <code>.sage</code> 里 <code>^</code> 是幂运算，异或请写 <code>^^</code>。</sub>
